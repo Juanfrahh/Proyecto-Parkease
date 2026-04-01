@@ -1,0 +1,30 @@
+{
+  "name": "parkease-frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@stripe/stripe-js": "^8.11.0",
+    "@turf/turf": "^7.3.4",
+    "axios": "^1.13.6",
+    "laravel-echo": "^2.3.1",
+    "leaflet": "^1.9.4",
+    "leaflet.markercluster": "^1.5.3",
+    "pinia": "^3.0.4",
+    "pusher-js": "^8.4.3",
+    "three": "^0.183.2",
+    "vue": "^3.5.30",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.2",
+    "@vitejs/plugin-vue": "^6.0.5",
+    "tailwindcss": "^4.2.2",
+    "vite": "^8.0.1"
+  }
+}
